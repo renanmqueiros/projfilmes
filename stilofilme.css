@@ -1,0 +1,55 @@
+body{
+    background-color: goldenrod;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    color: aqua;
+}
+
+.menu{
+    background-color: blue;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 5px solid #000;
+
+}
+
+.logo{
+    font-size: 50px;
+    font-weight: bold;
+    color: darkorange;
+}
+
+.links a {
+    margin-left: 20px; /* Dá um espaço entre um link e outro */
+    text-decoration: none; /* Tira o sublinhado debaixo das palavras */
+    color: #0e0d0d; /* Cor cinza para os links do menu */
+    font-weight: bold; /* Deixa os links destacados */
+
+}
+
+.footer{
+    background-color: deeppink;
+    text-align: center;
+}
+
+.container-jogos {
+    display: flex;
+    flex-wrap: wrap; /* Faz os itens pularem para a linha de baixo se não couberem */
+    justify-content: center;
+    gap: 20px; /* Espaço entre os cartões */
+    padding: 20px;
+}
+
+.cartao {
+    text-align: center; /* Centraliza o texto e a imagem */
+    width: 200px; /* Define um tamanho fixo para o cartão */
+}
+
+.cartao img {
+    width: 100%; /* A imagem ocupa toda a largura do cartão (200px) */
+    height: 300px; /* Altura padronizada para as capas */
+    object-fit: cover; /* Corta a imagem sem distorcer para caber no espaço */
+    border-radius: 10px;
+}
